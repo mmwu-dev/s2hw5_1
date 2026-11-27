@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>代數分式化簡隨機練習生成器 | HKDSE 數學科</title>
+  <title>Ex 5.1 代數分式化簡隨機練習生成器</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter & Noto Sans TC -->
@@ -132,14 +132,14 @@
           <div>
             <div class="flex flex-wrap items-center gap-2">
               <h1 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
-                代數分式化簡隨機練習生成器
+                Ex 5.1 代數分式化簡練習
               </h1>
               <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-50 text-blue-800 border border-blue-200">
-                對應 Ex 5.1 (10 大題型)
+                共 10 題
               </span>
             </div>
             <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
-              HKDSE 初中代數基礎 • 每次點擊自動生成全新數值、變數組合與逐行題解
+              每次點擊自動生成全新數值、變數組合與逐行題解
             </p>
           </div>
         </div>
@@ -184,16 +184,16 @@
     <section class="print-only hidden mb-4">
       <div class="flex justify-between items-end border-b-2 border-blue-900 pb-2 mb-3">
         <div>
-          <h2 class="text-xl font-bold text-blue-950">HKDSE 數學科同類練習工作紙：代數分式化簡</h2>
-          <p class="text-xs text-slate-600 mt-0.5">對應練習：Ex 5.1 (2b, 3b, 4b, 5a, 5b, 6b, 7b, 8b, 10b, Extra 11) ｜ 題目總數：10 題</p>
+          <h2 class="text-xl font-bold text-blue-950">Ex 5.1 代數分式化簡練習</h2>
         </div>
         <div class="text-right text-xs text-slate-600">
           <span id="print-mode-badge" class="font-semibold text-blue-900">學生練習卷</span>
         </div>
       </div>
-      <div class="print-header-grid grid-cols-3 gap-6 text-sm font-medium text-slate-800 mb-3">
+      <div class="print-header-grid grid-cols-4 gap-5 text-sm font-medium text-slate-800 mb-3">
         <div class="border-b border-slate-400 pb-1">姓名：</div>
         <div class="border-b border-slate-400 pb-1">班別：</div>
+        <div class="border-b border-slate-400 pb-1">學號：</div>
         <div class="border-b border-slate-400 pb-1">日期：</div>
       </div>
       <p class="text-sm font-bold text-slate-900">化簡以下各代數分式。</p>
@@ -219,7 +219,7 @@
   <!-- Footer (Screen Only) -->
   <footer class="no-print border-t border-slate-200 bg-white py-4 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <span>香港中學數學科教學輔助工具 • 代數分式化簡 (Simplification of Algebraic Fractions)</span>
+      <span>Ex 5.1 代數分式化簡隨機練習生成器</span>
       <span>支援 A4 列印與 PDF 匯出</span>
     </div>
   </footer>
@@ -768,10 +768,7 @@
                 <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-blue-900 text-white font-bold text-sm">
                   ${item.id}
                 </span>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">
-                  對應 ${item.ref}
-                </span>
-                <span class="no-print text-xs text-slate-400 hidden sm:inline">
+                <span class="no-print text-xs text-slate-500 font-medium">
                   ${item.title}
                 </span>
               </div>
